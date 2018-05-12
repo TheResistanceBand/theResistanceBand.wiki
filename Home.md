@@ -11,7 +11,9 @@ By: Marco White, Arpit Sheth, Brett Leibowitz
 4. [Web User Interface](https://github.com/TheResistanceBand/theResistanceBand/wiki/Web-User-Interface)
 5. [Assembling the Infinity Mirror](https://github.com/TheResistanceBand/theResistanceBand/wiki/Assembling-the-Infinity-Mirror)
 6. [Music Visualizer](https://github.com/TheResistanceBand/theResistanceBand/wiki/Music-Visualizer)
-7. [Next Steps](https://github.com/TheResistanceBand/theResistanceBand/wiki/Next-Steps)
+7. [Circuit Diagram](https://github.com/TheResistanceBand/theResistanceBand/wiki/Circuit-Diagram)
+8. [Arduino Code](https://github.com/TheResistanceBand/theResistanceBand/wiki/Arduino-Code)
+9. [Next Steps](https://github.com/TheResistanceBand/theResistanceBand/wiki/Next-Steps)
 
 ## Demo
 * [Demo Video](https://youtu.be/EaMxeQ6WM0Y)
