@@ -1,1 +1,1 @@
-music visualizer
+The music visualizer was created using a MSGEQ7 seven band graphic equalizer
