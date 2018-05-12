@@ -14,5 +14,5 @@ By: Marco White, Arpit Sheth, Brett Leibowitz
 7. [Next Steps](https://github.com/TheResistanceBand/theResistanceBand/wiki/Next-Steps)
 
 ## Demo
-[Demo Video](https://youtu.be/EaMxeQ6WM0Y)
+[Demo Video](https://youtu.be/EaMxeQ6WM0Y)  
 [User Test](https://youtu.be/5eZHs29eSfI)
