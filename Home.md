@@ -5,4 +5,10 @@ The Resistance Band is a plug-and-play device for music creation where a “band
 By: Marco White, Arpit Sheth, Brett Leibowitz
 
 ## Table of Contents
-1. 
+1. [Motivation](https://github.com/TheResistanceBand/theResistanceBand/wiki/Motivation)
+2. [System Architecture](https://github.com/TheResistanceBand/theResistanceBand/wiki/System-Architecture)
+3. [Instrument Design](https://github.com/TheResistanceBand/theResistanceBand/wiki/Instrument-Design)
+4. [Web User Interface](https://github.com/TheResistanceBand/theResistanceBand/wiki/Web-User-Interface)
+5. [Assembling the Infinity Mirror](https://github.com/TheResistanceBand/theResistanceBand/wiki/Assembling-the-Infinity-Mirror)
+6. [Music Visualizer](https://github.com/TheResistanceBand/theResistanceBand/wiki/Music-Visualizer)
+7. [Next Steps](https://github.com/TheResistanceBand/theResistanceBand/wiki/Next-Steps)
