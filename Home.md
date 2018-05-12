@@ -12,3 +12,7 @@ By: Marco White, Arpit Sheth, Brett Leibowitz
 5. [Assembling the Infinity Mirror](https://github.com/TheResistanceBand/theResistanceBand/wiki/Assembling-the-Infinity-Mirror)
 6. [Music Visualizer](https://github.com/TheResistanceBand/theResistanceBand/wiki/Music-Visualizer)
 7. [Next Steps](https://github.com/TheResistanceBand/theResistanceBand/wiki/Next-Steps)
+
+## Demo
+[Demo Video](https://youtu.be/EaMxeQ6WM0Y)
+[User Test](https://youtu.be/5eZHs29eSfI)
