@@ -1,1 +1,3 @@
-web ui
+Our web interface gave the user control over which sounds would be played when an instrument interaction took place. Each input has a choice between three available sounds that can be associated with a specific instrument. Tune A-C corresponds to the theremin, Flex A-C corresponds to the flex guitar, and Drum 1-3 A-C corresponds to the three drums. There are also three songs available to be played by clicking either of the Song 1-3 buttons. These songs are meant to be background instrumentals that you could use as a starting point for your musical creation. The three red circles in the top right corner of the web interface correspond to recording, playing, and stopping a vocal sample from the microphone.
+
+![WebUI](https://github.com/TheResistanceBand/theResistanceBand/blob/master/diagrams/ui.PNG)
