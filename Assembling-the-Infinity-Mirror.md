@@ -2,4 +2,4 @@ Infinity mirrors have been a popular craze for quite some time and they're actua
 
 ![Visualizer](https://github.com/TheResistanceBand/theResistanceBand/blob/master/diagrams/visualizer-case.PNG)
 
-![Paper Prototype](https://github.com/TheResistanceBand/theResistanceBand/blob/master/diagrams/paper-prototype.jpg)
+![Paper Prototype](https://github.com/TheResistanceBand/theResistanceBand/blob/2a81b7d6db2a1b834718e30198dba64b6c7d48c3/diagrams/paper-prototype.jpg)
