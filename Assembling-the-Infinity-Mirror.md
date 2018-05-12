@@ -1,1 +1,1 @@
-infinity mirror
+Infinity mirrors have been a popular craze for quite some time and they're actually fairly simple to make.
