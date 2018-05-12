@@ -1,1 +1,2 @@
-The music visualizer was created using a MSGEQ7 seven band graphic equalizer
+## Visualizer Circuit
+The music visualizer was created using a MSGEQ7 seven band graphic equalizer consisting of seven band pass filters. We only used the first six of these bands as the seventh band had a center frequency of about 16kHz which is pretty much inaudible. Each band was then synced to a row of LEDs on the infinity mirror. The lowest frequency band was allocated the widest row of LEDs at the top of the mirror, and each subsequent band was allocated a smaller row following the arc of the mirror. The six bands made up a semi-circle along the circumference of the mirror which was then mirrored to the other side of the mirror.
